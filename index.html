@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blue Weather App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP WAVEFORM VISUALIZER -->
+    <canvas id="audioVis"></canvas>
+
+    <!-- WEATHER PANEL -->
+    <div id="weatherPanel">
+        <div id="mainTemp">--°</div>
+        <div id="condition">Loading...</div>
+        <div id="location">Detecting location...</div>
+
+        <div id="details">
+            <div><span>Feels Like:</span> <span id="feelsLike">--°</span></div>
+            <div><span>High / Low:</span> <span id="highLow">--° / --°</span></div>
+            <div><span>Humidity:</span> <span id="humidity">--%</span></div>
+            <div><span>Wind:</span> <span id="wind">-- mph</span></div>
+        </div>
+
+        <div id="forecast"></div>
+    </div>
+
+    <!-- MUSIC PLAYER -->
+    <div id="musicPlayer">
+        <button id="playPause">▶</button>
+        <button id="nextTrack">⏭</button>
+        <span id="trackName">Loading track...</span>
+        <input type="range" id="volume" min="0" max="1" step="0.01">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

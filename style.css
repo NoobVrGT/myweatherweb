@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0f1c;
+    font-family: "Inter", sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* TOP WAVEFORM */
+#audioVis {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* WEATHER PANEL */
+#weatherPanel {
+    width: 650px;
+    margin: 160px auto 0 auto;
+    padding: 30px;
+    background: rgba(20, 35, 60, 0.7);
+    border: 2px solid rgba(255,255,255,0.25);
+    border-radius: 18px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+
+#mainTemp {
+    font-size: 80px;
+    font-weight: 700;
+    color: #e8f1ff;
+    text-shadow: 0 0 20px rgba(255,255,255,0.4);
+}
+
+#condition {
+    font-size: 22px;
+    margin-top: 10px;
+    color: #d0e6ff;
+}
+
+#location {
+    font-size: 18px;
+    margin-top: 5px;
+    color: #9fc6ff;
+}
+
+/* DETAILS GRID */
+#details {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    font-size: 16px;
+}
+
+#details span:first-child {
+    color: #c7ddff;
+}
+
+/* FORECAST */
+#forecast {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.forecast-day {
+    text-align: center;
+    width: 70px;
+}
+
+.forecast-day img {
+    width: 45px;
+    filter: drop-shadow(0 0 6px rgba(255,255,255,0.4));
+}
+
+.forecast-day .day {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #c7ddff;
+}
+
+.forecast-day .temp {
+    margin-top: 3px;
+    font-size: 13px;
+    color: #9fc6ff;
+}
+
+/* MUSIC PLAYER */
+#musicPlayer {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 450px;
+    padding: 12px 18px;
+    background: rgba(20, 35, 60, 0.7);
+    border: 2px solid rgba(255,255,255,0.25);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+#musicPlayer button {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.4);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#trackName {
+    flex: 1;
+    font-size: 14px;
+    color: #e8f1ff;
+}
+
+#volume {
+    width: 80px;
+}
